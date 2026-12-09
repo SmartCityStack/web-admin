@@ -1,0 +1,41 @@
+:root {
+  --app-background: color-mix(in srgb, var(--p-content-background), var(--p-content-border-color) 35%);
+  --app-shadow: color-mix(in srgb, var(--p-surface-950), transparent 90%);
+  --app-media-scrim: color-mix(in srgb, var(--p-surface-950), transparent 27%);
+
+  --radius-1: 14px;
+
+  --media-mobile: 800px;
+  --media-Tablet: 1350px;
+
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9375rem;
+  color: var(--p-text-color);
+  background: var(--app-background);
+  margin: 0;
+  min-height: 100vh;
+  transition:
+    color 0.5s,
+    background-color 0.5s;
+  line-height: 1.45;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+iframe {
+  border: 0;
+}
+
+.row {
+  display: flex;
+  flex-flow: row;
+}
