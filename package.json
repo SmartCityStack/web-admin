@@ -1,5 +1,5 @@
 {
-  "name": "smartcity-admin",
+  "name": "admin",
   "private": true,
   "version": "0.5.0",
   "type": "module",
@@ -13,12 +13,15 @@
     "primeicons": "^7.0.0",
     "primevue": "^4.5.5",
     "quill": "^2.0.3",
-    "vue": "^3.5.32",
-    "vue-router": "^5.0.6"
+    "vue": "^3.5.47",
+    "vue-router": "^5.6.1"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^6.0.6",
-    "sass-embedded": "^1.99.0",
-    "vite": "^8.0.10"
+    "@vitejs/plugin-vue": "^6.1.1",
+    "sass-embedded": "^1.109.0",
+    "vite": "^8.4.2"
+  },
+  "engines": {
+    "node": ">=24.22.2"
   }
 }
